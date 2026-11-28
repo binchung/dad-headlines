@@ -12,12 +12,21 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>每日頭條｜2026 年 11 月 27 日</title>
+      <title>每日頭條｜2026 年 11 月 27 日（v4）</title>
       <description>三〇一關稅後續、歐盟援烏資金角力、美烏十九點和平草案、金正恩亮出核牌、韓銀升息、日本防衛費、感恩節風暴、歐洲央行換帥。</description>
       <pubDate>Fri, 27 Nov 2026 20:47:07 +0800</pubDate>
       <guid isPermaLink="false">dad-headlines-2026-11-27</guid>
       <enclosure url="https://binchung.github.io/dad-headlines/episodes/2026-11-27.mp3" length="5060397" type="audio/mpeg" />
       <itunes:duration>632</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>每日頭條｜2026 年 11 月 27 日（Plus）</title>
+      <description>三〇一關稅後續、歐盟援烏資金角力、美烏十九點和平草案、金正恩亮出核牌、韓銀升息、日本防衛費、感恩節風暴、歐洲央行換帥。</description>
+      <pubDate>Fri, 27 Nov 2026 18:30:00 +0800</pubDate>
+      <guid isPermaLink="false">dad-headlines-2026-11-27-plus</guid>
+      <enclosure url="https://binchung.github.io/dad-headlines/episodes/2026-11-27-plus.mp3" length="5180781" type="audio/mpeg" />
+      <itunes:duration>648</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
