@@ -12,6 +12,15 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>每日頭條｜2026 年 12 月 11 日（v4）</title>
+      <description>聯準會今年二度升息、美股大跌，以色列信任投票、艾森科特組閣成功等十五則頭條。</description>
+      <pubDate>Fri, 11 Dec 2026 06:27:36 +0800</pubDate>
+      <guid isPermaLink="false">dad-headlines-2026-12-11</guid>
+      <enclosure url="https://binchung.github.io/dad-headlines/episodes/2026-12-11.mp3" length="4708845" type="audio/mpeg" />
+      <itunes:duration>589</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日頭條｜2026 年 12 月 10 日（v4）</title>
       <description>聯準會今年二度升息、以色列信任投票、美國成屋銷售創二零一零年以來新低等十八則頭條。</description>
       <pubDate>Thu, 10 Dec 2026 06:57:01 +0800</pubDate>
