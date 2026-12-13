@@ -12,6 +12,15 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>每日頭條｜2026 年 12 月 14 日（v4）</title>
+      <description>二十國集團邁阿密峰會、川習第四次會面、塞爾維亞爆炸調查等十九則頭條。</description>
+      <pubDate>Mon, 14 Dec 2026 06:30:31 +0800</pubDate>
+      <guid isPermaLink="false">dad-headlines-2026-12-14</guid>
+      <enclosure url="https://binchung.github.io/dad-headlines/episodes/2026-12-14.mp3" length="4476909" type="audio/mpeg" />
+      <itunes:duration>560</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日頭條｜2026 年 12 月 13 日（v4）</title>
       <description>塞爾維亞軍工廠爆炸、川普施壓澤倫斯基、二十國集團美中晚餐等十六則頭條。</description>
       <pubDate>Sun, 13 Dec 2026 06:27:04 +0800</pubDate>
