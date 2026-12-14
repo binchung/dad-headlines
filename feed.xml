@@ -12,6 +12,15 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>每日頭條｜2026 年 12 月 15 日（v4）</title>
+      <description>二十國集團歐洲領袖施壓普丁、俄烏三次節日停火、美中第四次會談等二十則頭條。</description>
+      <pubDate>Tue, 15 Dec 2026 07:07:28 +0800</pubDate>
+      <guid isPermaLink="false">dad-headlines-2026-12-15</guid>
+      <enclosure url="https://binchung.github.io/dad-headlines/episodes/2026-12-15.mp3" length="5002221" type="audio/mpeg" />
+      <itunes:duration>625</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日頭條｜2026 年 12 月 14 日（v4）</title>
       <description>二十國集團邁阿密峰會、川習第四次會面、塞爾維亞爆炸調查等十九則頭條。</description>
       <pubDate>Mon, 14 Dec 2026 06:30:31 +0800</pubDate>
