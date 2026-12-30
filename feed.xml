@@ -12,6 +12,15 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>每日頭條｜2026 年 12 月 31 日（v4）</title>
+      <description>古巴誓言不投降、金正恩向川普示好、烏克蘭跨年停火前基輔再遭攻擊、聯準會憂通膨停滯、日經首度站上六萬點等二十則。</description>
+      <pubDate>Thu, 31 Dec 2026 06:38:05 +0800</pubDate>
+      <guid isPermaLink="false">dad-headlines-2026-12-31</guid>
+      <enclosure url="https://binchung.github.io/dad-headlines/episodes/2026-12-31.mp3" length="4243053" type="audio/mpeg" />
+      <itunes:duration>530</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日頭條｜2026 年 12 月 30 日（v4）</title>
       <description>古巴空襲安理會緊急開會、古巴先例牽動台海、谷歌人工智慧模型程式碼遭竊、烏克蘭機器人作戰、加薩死亡突破七萬五千人等十七則。</description>
       <pubDate>Wed, 30 Dec 2026 06:27:38 +0800</pubDate>
