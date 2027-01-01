@@ -12,6 +12,15 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>每日頭條｜2027 年 1 月 2 日（v4）</title>
+      <description>伊朗邀五國會談、美國備妥對古巴第二波打擊、加拿大汽車關稅升至百分之三十五、韓國出口首破一兆美元等二十則。</description>
+      <pubDate>Sat, 02 Jan 2027 07:02:58 +0800</pubDate>
+      <guid isPermaLink="false">dad-headlines-2027-01-02</guid>
+      <enclosure url="https://binchung.github.io/dad-headlines/episodes/2027-01-02.mp3" length="4463277" type="audio/mpeg" />
+      <itunes:duration>558</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日頭條｜2027 年 1 月 1 日（v4）</title>
       <description>川普考慮再打伊朗、烏克蘭鯨魚行動大反攻、古巴哈瓦那總動員、美國禁中國車十五年、油價全年漲百分之四十八等二十則。</description>
       <pubDate>Fri, 01 Jan 2027 06:25:12 +0800</pubDate>
